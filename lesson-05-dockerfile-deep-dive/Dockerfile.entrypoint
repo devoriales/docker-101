@@ -1,0 +1,3 @@
+FROM alpine:3.24
+ENTRYPOINT ["echo"]
+CMD ["hello"]

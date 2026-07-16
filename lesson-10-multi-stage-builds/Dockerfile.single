@@ -1,0 +1,8 @@
+# Single-stage: the ENTIRE Go toolchain ships with the app. Don't do this.
+FROM golang:1.26
+
+WORKDIR /app
+COPY go.mod main.go ./
+RUN CGO_ENABLED=0 go build -o server .
+
+CMD ["./server"]

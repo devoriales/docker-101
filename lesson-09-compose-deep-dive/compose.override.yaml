@@ -1,0 +1,6 @@
+# Merged automatically on top of compose.yaml by every `docker compose` command.
+# Typical use: development-only settings that must not reach production.
+services:
+  web:
+    environment:
+      FLASK_DEBUG: "1"

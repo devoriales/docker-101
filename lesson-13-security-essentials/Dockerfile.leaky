@@ -1,0 +1,3 @@
+FROM alpine:3.24
+ARG API_TOKEN
+RUN echo "fetching private deps with $API_TOKEN" > /setup.log

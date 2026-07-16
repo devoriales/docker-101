@@ -1,0 +1,5 @@
+FROM alpine:3.24
+ARG BUILD_NUMBER=unset
+ENV APP_ENV=production
+RUN echo "at build time: BUILD_NUMBER=$BUILD_NUMBER APP_ENV=$APP_ENV" > /build-info.txt
+CMD ["sh", "-c", "cat /build-info.txt && echo \"at run time:   BUILD_NUMBER=$BUILD_NUMBER APP_ENV=$APP_ENV\""]

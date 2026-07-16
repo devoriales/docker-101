@@ -1,0 +1,12 @@
+# Real env files — lessons 9 and 16 have you copy .env.example to .env
+.env
+
+# Created by you during lesson 5's build-context demo
+.venv-junk/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
